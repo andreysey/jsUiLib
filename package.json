@@ -22,11 +22,11 @@
     "babel-loader": "^8.0.6",
     "browser-sync": "^2.26.7",
     "core-js": "^3.4.2",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-clean-css": "^4.2.0",
     "gulp-postcss": "^8.0.0",
-    "gulp-sass": "^4.0.2",
-    "webpack": "^4.41.2",
-    "webpack-stream": "^5.2.1"
+    "gulp-sass": "^6.0.1",
+    "webpack": "^5.114.0",
+    "webpack-stream": "^7.0.0"
   }
 }
